@@ -1,0 +1,16 @@
+--- PAGE 1 ---
+DATE JULY 28, 2025 WEEK 2 - MACHINE LEARNING ENGINEER IN THE GENERATIVE Al ERA
+LLMO |
+Understanding the Architecture and Training of Large Language Models
+
+
+--- PAGE 2 ---
+e Transformer Architecture and Attention
+Mechanism
+e Next Token Prediction and Hallucination
+e LLM Pretraining
+Agenda e Supervised Fine-Tuning (SFT)
+e Alignment Techniques: DPO and PPO
+e Data Requirements, Costs, and Challenges
+e Test-Time Scaling (01, O3)
+e Hands-On Project Introduction
